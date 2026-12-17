@@ -29,8 +29,7 @@ corresponding amplitudes are 0.4765625 and 0.004150390625.
 
 ## Setup and checks
 
-Python 3.12 is tested. No quantum hardware is required.
-
+Python 3.12 or higher
 ```sh
 python -m venv .venv
 source .venv/bin/activate
